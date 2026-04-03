@@ -54,6 +54,10 @@
 * Photon is also compatible with [Distant Horizons](https://www.curseforge.com/minecraft/mc-mods/distant-horizons) and [Voxy](https://modrinth.com/mod/voxy)
 * Apple Metal: Disable _SH Skylight_ and _Colored Shadows_
 
+### Minecraft 26.1.1
+* For Minecraft `26.1.1`, use Iris and select the `mc26_balanced` profile for the best FPS/quality tradeoff.
+* This profile keeps the main Photon look, but trims the most expensive cloud, shadow and reflection passes to reduce frame-time spikes.
+
 ## Showcase videos
 
 <div align = "center">
